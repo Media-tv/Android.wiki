@@ -1,6 +1,6 @@
 '''PlexMedia 5.8.28 Released'''
 ''July 13, 2018''
-* [[Geoportal Server 1.2.5   What's New |Geoportal Server 1.2.5   What's New ]]
+* [[PlexMedia 1.2.5   What's New |Home ]]
 * [[Version-1.2.5 | Geoportal Server 1.2.5 Release Notes]]
 {|style="border-collapse: collapse; border-width: 1px; border-style: solid; border-color: #000"
 |- 
