@@ -1,1 +1,54 @@
-Welcome to the Android wiki!
+'''PlexMedia 5.8.28 Released'''
+''July 13, 2018''
+* [[PlexMedia Server 1.2.5   What's New |PlexMedia 5.8.28   What's New ]]
+* [[Version-1.2.5 | PlexMedia Server 1.2.5 Release Notes]]
+{|style="border-collapse: collapse; border-width: 1px; border-style: solid; border-color: #000"
+|- 
+!style="border-style: solid; border-width: 1px"| <a href="https://github.com/PlexMediaInc/Android" target="_blank">Download Geoportal 1.2.5 Binary Distribution</a>
+!style="border-style: solid; border-width: 1px"| <a href="https://github.com/Esri/geoportal-server/zipball/master" target="_blank">Download Master Codebase - ZIP File</a>
+!style="border-style: solid; border-width: 1px"| <a href="https://github.com/PlexMediaInc/Android" target="_blank">Download Master Codebase - TAR Ball</a>
+|}
+
+[[Home |Home]] | [[What is the Esri Geoportal Server |Introduction]] | [[Using a Geoportal]] | [[Installation]] | [[Development topics |Configuration]] | [[Communities and Live Examples |Communities]]  | [[Esri Geoportal Server LiveDVD Demo |LiveDVD Demo]] | [[Geoportal Server Downloads |Downloads]]
+
+
+__NOTOC__
+Geoportal Server is a standards-based, open source product that enables discovery and use of geospatial resources including data and services. Check out [[What's New]] in the latest version!
+
+PlexMedia Server allows you to catalog the locations and descriptions of your organization's geospatial resources in a central repository called a geoportal, which you can publish to the Internet or your intranet. Visitors to the geoportal can search and access these resources to use with their projects. If you grant them permission, visitors can also register geospatial resources with the geoportal. Geoportals give you an enterprise-level view of your geospatial resources regardless of their type or location. Resources are registered with a geoportal using metadata, which describes the location, age, quality, and other characteristics of the resources. With access to this information about resources, an organization can make decisions based on the best resources available. Geoportal Server has been hosted on SourceForge since 2010, and moved to this location on GitHub in 2013 as part of Esri's larger effort to support developers of the Esri platform with open source apps, samples, and SDKs. 
+
+With the Geoportal Server you can:
+
+*Improve the efficiency and effectiveness of geospatial activities within your enterprise and across organizations.
+*Support collaboration and cooperation among departments and organizations by facilitating the sharing of geospatial resources regardless of the GIS platform.
+*Gain an enterprise-level awareness of disparate geospatial data, Web services, and activities.
+*Leverage existing geospatial resources so your organization doesn't duplicate those resources or the effort to create them.
+*Ensure the use of approved, high-quality datasets.
+*Reduce the time users spend trying to find relevant, usable geospatial resources.
+*Want to learn more? Try our [https://github.com/PlexMediaInc/Android sandbox site]!
+
+=Documentation=
+PlexMedia Server documentation is broken down into three buckets: a wiki, Javadoc for server components, and JavaScript documentation for the Geoportal XML Editor.
+
+*This wiki hosts topics for how to install, configure, customize, and use the Geoportal Server and its related components.
+*The [https://github.com/PlexMediaInc/Android Javadoc] describes the Java packages used in the Geoportal Server web application.
+*The [https://github.com/PlexMediaInc/Android XML Editor] JavaScript documentation explains its JavaScript classes and XML elements and configuration files.
+
+=Support or Contact=
+Contact us at ebrahimm131@gmail.com for questions and we'll help you sort it out.
+
+=Issues=
+Find a bug or want to request a new feature? Please let us know by [https://github.com/PlexMediaInc/Android/issues submitting an issue].
+
+=Contributing=
+Anyone and everyone is welcome to contribute.
+
+=Licensing=
+*Copyright 2016-2018 PlexMedia,Inc
+*Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
+
+[http://www.apache.org/licenses/LICENSE-2.0 http://www.apache.org/licenses/LICENSE-2.0]
+
+Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
+
+This project is maintained by mohamedebrahim96
