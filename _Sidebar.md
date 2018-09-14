@@ -1,1 +1,3 @@
 side bar
+ hide
+login
