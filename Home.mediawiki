@@ -4,7 +4,7 @@
 * [[Version-5.8.28 | PlexMedia 5.8.28 Release Notes]]
 {|style="border-collapse: collapse; border-width: 1px; border-style: solid; border-color: #000"
 |- 
-!style="border-style: solid; border-width: 1px"| <a href="https://github.com/PlexMediaInc/Android/raw/master/version/release/app-release.apk" target="_blank">Download PlexMedia APK Distribution</a>
+!style="border-style: solid; border-width: 1px"| <a href="https://github.com/PlexMediaInc/Android/raw/master/version/release/app-release.apk" target="_blank">Download PlexMedia Distribution - APK </a>
 !style="border-style: solid; border-width: 1px"| <a href="https://github.com/PlexMediaInc/Android/raw/master/" target="_blank">Download Master Codebase - ZIP File</a>
 !style="border-style: solid; border-width: 1px"| <a href="https://github.com/PlexMediaInc/Android/raw/master/" target="_blank">Download Master Codebase - TAR Ball</a>
 |}
@@ -25,30 +25,30 @@ With the Geoportal Server you can:
 *Leverage existing geospatial resources so your organization doesn't duplicate those resources or the effort to create them.
 *Ensure the use of approved, high-quality datasets.
 *Reduce the time users spend trying to find relevant, usable geospatial resources.
-*Want to learn more? Try our [http://gptogc.esri.com/geoportal sandbox site]!
+*Want to learn more? Try our [https://github.com/PlexMediaInc/Android sandbox site]!
 
 =Documentation=
-Geoportal Server documentation is broken down into three buckets: a wiki, Javadoc for server components, and JavaScript documentation for the Geoportal XML Editor.
+PlexMedia Server documentation is broken down into three buckets: a wiki, Javadoc for server components, and JavaScript documentation for the Geoportal XML Editor.
 
 *This wiki hosts topics for how to install, configure, customize, and use the Geoportal Server and its related components.
-*The [http://esri.github.com/geoportal-server/javadoc/current Javadoc] describes the Java packages used in the Geoportal Server web application.
-*The [http://esri.github.com/geoportal-server/gxe/xmldoc XML Editor] JavaScript documentation explains its JavaScript classes and XML elements and configuration files.
+*The [https://github.com/PlexMediaInc/Android Javadoc] describes the Java packages used in the Geoportal Server web application.
+*The [https://github.com/PlexMediaInc/Android XML Editor] JavaScript documentation explains its JavaScript classes and XML elements and configuration files.
 
 =Support or Contact=
-Contact us at portal@esri.com for questions and we'll help you sort it out.
+Contact us at ebrahimm131@gmail.com for questions and we'll help you sort it out.
 
 =Issues=
-Find a bug or want to request a new feature? Please let us know by [https://github.com/Esri/geoportal-server/issues submitting an issue].
+Find a bug or want to request a new feature? Please let us know by [https://github.com/PlexMediaInc/Android/issues submitting an issue].
 
 =Contributing=
 Anyone and everyone is welcome to contribute.
 
 =Licensing=
-*Copyright 2010-2014 Esri
+*Copyright 2016-2018 PlexMedia, Inc
 *Licensed under the Apache License, Version 2.0 (the "License"); you may not use this file except in compliance with the License. You may obtain a copy of the License at
 
 [http://www.apache.org/licenses/LICENSE-2.0 http://www.apache.org/licenses/LICENSE-2.0]
 
 Unless required by applicable law or agreed to in writing, software distributed under the License is distributed on an "AS IS" BASIS, WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied. See the License for the specific language governing permissions and limitations under the License.
 
-This project is maintained by Esri
+This project is maintained by @mohamedebrahim96
