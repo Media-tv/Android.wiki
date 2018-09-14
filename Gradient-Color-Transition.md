@@ -1,5 +1,5 @@
 This doc explains how to create Instagram like Gradient color transition in android.
-<img src="https://github.com/PlexMediaInc/Plex-Design/blob/master/login-animation.gif?raw=true" width="250">
+<img src="https://github.com/PlexMediaInc/Plex-Design/blob/master/login-animation.gif?raw=true" width="100%">
 1. Create some gradient color drawables inside drawable Folder.     
 
 a) color1.xml  
