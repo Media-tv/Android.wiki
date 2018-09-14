@@ -1,12 +1,12 @@
 '''PlexMedia 5.8.28 Released'''
 ''July 13, 2018''
-* [[PlexMedia 5.8.28   What's New | PlexMedia 5.8.28 ]]
-* [[Version-5.8.28 | Geoportal Server 5.8.28 Release Notes]]
+* [[PlexMedia 5.8.28   What's New | PlexMedia 5.8.28 What's New ]]
+* [[Version-5.8.28 | PlexMedia 5.8.28 Release Notes]]
 {|style="border-collapse: collapse; border-width: 1px; border-style: solid; border-color: #000"
 |- 
-!style="border-style: solid; border-width: 1px"| <a href="http://esri.github.io/geoportal-server/distribution/1.2.5/geoportal-1.2.5.zip" target="_blank">Download Geoportal 1.2.5 Binary Distribution</a>
-!style="border-style: solid; border-width: 1px"| <a href="https://github.com/Esri/geoportal-server/zipball/master" target="_blank">Download Master Codebase - ZIP File</a>
-!style="border-style: solid; border-width: 1px"| <a href="https://github.com/Esri/geoportal-server/tarball/master" target="_blank">Download Master Codebase - TAR Ball</a>
+!style="border-style: solid; border-width: 1px"| <a href="https://github.com/PlexMediaInc/Android/raw/master/version/release/app-release.apk" target="_blank">Download PlexMedia APK Distribution</a>
+!style="border-style: solid; border-width: 1px"| <a href="https://github.com/PlexMediaInc/Android/raw/master/" target="_blank">Download Master Codebase - ZIP File</a>
+!style="border-style: solid; border-width: 1px"| <a href="https://github.com/PlexMediaInc/Android/raw/master/" target="_blank">Download Master Codebase - TAR Ball</a>
 |}
 
 [[Home |Home]] | [[What is the Esri Geoportal Server |Introduction]] | [[Using a Geoportal]] | [[Installation]] | [[Development topics |Configuration]] | [[Communities and Live Examples |Communities]]  | [[Esri Geoportal Server LiveDVD Demo |LiveDVD Demo]] | [[Geoportal Server Downloads |Downloads]]
