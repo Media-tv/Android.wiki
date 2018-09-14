@@ -70,4 +70,47 @@ d) color4.xml
             android:drawable="@drawable/color4"
             android:duration="10000" />
     </animation-list>
-```  
+```    
+3. Apply the animation_list created above as a background to the top view of your activity layout.
+    <?xml version="1.0" encoding="utf-8"?>
+    <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        xmlns:tools="http://schemas.android.com/tools"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:background="@drawable/animation_list"
+        android:id="@+id/container">
+        
+        <!-- Child Views -->
+        
+    </LinearLayout>
+    
+4. Inside your activity use AnimationDrawable to apply the transition.
+    LinearLayout container = (LinearLayout) findViewById(R.id.container);
+    
+    AnimationDrawable anim = (AnimationDrawable) container.getBackground();
+    anim.setEnterFadeDuration(6000);
+    anim.setExitFadeDuration(2000);
+    
+5. Starting animation:- start the animation on onResume.
+    @Override
+    protected void onResume() {
+        super.onResume();
+        if (anim != null && !anim.isRunning())
+            anim.start();
+    }
+      
+6. Stopping animation:- stop the animation on onPause.
+    @Override
+    protected void onPause() {
+        super.onPause();
+        if (anim != null && anim.isRunning())
+            anim.stop();
+    }
+
+/* * That's all you need to apply the gradient color animation transition.
+   * Above is just the example using 4 gradients.
+   * You can create as many gradients as you need.
+   * and can create the animation_list using that gradients.
+   * */
+  // --------------------------------------------------------------------------------------------------------------
