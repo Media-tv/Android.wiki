@@ -1,7 +1,7 @@
 This doc explains how to create Instagram like Gradient color transition in android.
 
-1. Create some gradient color drawables inside drawable Folder.
-  a) color1.xml
+1. Create some gradient color drawables inside drawable Folder.   
+  a) color1.xml  
 ```
     <?xml version="1.0" encoding="utf-8"?>
     <shape xmlns:android="http://schemas.android.com/apk/res/android">
@@ -11,7 +11,7 @@ This doc explains how to create Instagram like Gradient color transition in andr
         android:angle="0"/>
     </shape>
 ```
-=======================================
+=======================================   
   b) color2.xml
 ```
     <?xml version="1.0" encoding="utf-8"?>
@@ -22,7 +22,7 @@ This doc explains how to create Instagram like Gradient color transition in andr
             android:angle="45"/>
     </shape>
 ```
-=======================================
+=======================================   
   c) color3.xml
 ``` 
     <?xml version="1.0" encoding="utf-8"?>
@@ -33,7 +33,7 @@ This doc explains how to create Instagram like Gradient color transition in andr
             android:angle="90"/>
     </shape>
 ```
-======================================= 
+=======================================    
   d) color4.xml
 ```
  <?xml version="1.0" encoding="utf-8"?>
@@ -45,7 +45,7 @@ This doc explains how to create Instagram like Gradient color transition in andr
     </shape>
 ```
     
-=======================
+=======================   
 2. Create animation list using the above created gradient colors, animation_list.xml, inside drawable folder  
 
 ```   
@@ -64,4 +64,4 @@ This doc explains how to create Instagram like Gradient color transition in andr
             android:drawable="@drawable/color4"
             android:duration="10000" />
     </animation-list>
-```
+```  
